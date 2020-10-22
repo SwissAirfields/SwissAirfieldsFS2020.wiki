@@ -1,4 +1,5 @@
-Categories from Wikipedia
+Viele viele Flugplätze...
+(Kategorien gemäss BAZL)
 
 ## Flugfelder
     ICAO  Name                    Zustand in FS2020
@@ -22,6 +23,7 @@ Categories from Wikipedia
     LSPU  Münster
     LSGN  Neuchatel
     LSTA  Raron
+    LSGR  Reichenbach
     LSGK  Saanen
     LSZV  Sitterdorf
     LSZK  Speck-Fehraltorf
@@ -69,9 +71,14 @@ Categories from Wikipedia
     ICAO  Name                    Zustand in FS2020
     LSMA  ALpnach
     LSZC  Buochs
+    LSMD  Dübendorf
     LSME  Emmen
     LSMP  Payerne
 
 ## Militärflugplätze
     ICAO  Name                    Zustand in FS2020
     LSMM  Meiringen
+
+
+## Stillgelegte, Ehemalige, Temporäre
+San Vittore, Kestenholz, Ascona, Hasenstrick, Porrentruy, Interlaken, Turtmann
