@@ -2,8 +2,8 @@ This is meant as a community project to collect the efforts of flight simmers th
 
 For many airfields it really doesn't take much to radically improve the generated instance. However, there should be some minimum quality requirements for airfields to be released within this project. For that purpose there are three "stages" of fidelity, each with its own checklist.
 
-Stage 1: Make it functional
-Stage 2: Make it pretty
-Stage 3: Make it perfect
+* Stage 1: Make it functional
+* Stage 2: Make it pretty
+* Stage 3: Make it perfect
 
 
