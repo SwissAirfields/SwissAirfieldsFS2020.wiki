@@ -1,8 +1,8 @@
 # Stage 1 (functional)
 * Exclusion polygon
 * Airport
-** Properties
-** ToDelete flags
+    * Properties
+    * ToDelete flags
 * Patch ground texture ([Tutorial](https://www.youtube.com/watch?v=PmABmcftfrk))
 * Runway
 ** VASI/PAPI
