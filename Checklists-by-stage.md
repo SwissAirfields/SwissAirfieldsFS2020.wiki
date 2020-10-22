@@ -1,4 +1,4 @@
-# Stage 1 (functional)
+## Stage 1 (functional)
 * Exclusion polygon
 * Airport
     * Properties
@@ -20,7 +20,7 @@
     * AFIS --> UNICOM
 * Runway and taxiway lighting (if applicable)
 
-Stage 2 (pretty)
+## Stage 2 (pretty)
 * Fences
 * Parked cars
 * Tables and chairs (restaurant...)
@@ -31,7 +31,7 @@ Stage 2 (pretty)
 * People?
 * Water surfaces
 
-Stage 3 (perfect)
+## Stage 3 (perfect)
 * Higher resolution elevation data (method not yet published)
 * Replace ground textures (projected meshes?)
 * Custom buildings, 3d objects
