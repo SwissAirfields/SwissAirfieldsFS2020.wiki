@@ -5,19 +5,19 @@
     * ToDelete flags
 * Patch ground texture ([Tutorial](https://www.youtube.com/watch?v=PmABmcftfrk))
 * Runway
-** VASI/PAPI
+    * VASI/PAPI
 * Aprons
 * Taxiways and Parking ([Tutorial](https://www.youtube.com/watch?v=ekRm-723JhU&t=1061s))
-** Set headings of parkings AFTER connecting to taxiway
-** Fuel type parking
-** Remove ground crew, probability for parked planes, vehicles etc.: ([discussion](https://forums.flightsimulator.com/t/how-do-i-remove-ground-crew/267790/61))
+    * Set headings of parkings AFTER connecting to taxiway
+    * Fuel type parking
+    * Remove ground crew, probability for parked planes, vehicles etc.: ([discussion](https://forums.flightsimulator.com/t/how-do-i-remove-ground-crew/267790/61))
 * Place wind sock(s)
 * Place basic 3d objects
-** airport buildings from stock library ("gen_hangar_xx")
-** polygons for groups of trees
+    * airport buildings from stock library ("gen_hangar_xx")
+    * polygons for groups of trees
 * Set com frequencies ([discussion](https://www.fsdeveloper.com/forum/threads/introduction-to-msfs-sdk-scenery.448469/page-2))
-** Check "SimpleNavData"-Sample from SDK-Folder for possible types
-** AFIS --> UNICOM
+    * Check "SimpleNavData"-Sample from SDK-Folder for possible types
+    * AFIS --> UNICOM
 * Runway and taxiway lighting (if applicable)
 
 Stage 2 (pretty)
