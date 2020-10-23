@@ -1,6 +1,11 @@
 Viele viele Flugplätze...
 (Kategorien gemäss BAZL)
 
+* Generell scheinen Grasplätze nur minimal modelliert zu sein (nur Piste - generiert aus Nav-Daten?)
+* Bei Plätzen mit Hartbelag scheint sich jemand (oder eine AI) mit Taxiways und Parkings befasst zu haben (Naiv)
+* Einige Plätze fehlen ganz (Umlaut?). Andere sind vorhanden obwohl stillgelegt.
+
+
 ## Flugfelder
     ICAO  Name                    Zustand in FS2020
     LSPM  Ambri-Piotta            Piste, Taxiways, Parking (falscher Ort), Windsack, Com falsch
