@@ -18,6 +18,7 @@ TODO:
 ## LSPG Kägiswil
 * Roughly "Stage 1" state
 * Excluded high-rise OSM-buildings that littered the area
+* Has its own tower frequency at the moment as Alpnach is still original with incorrect frequency. Wonder what will happen once Alpnach gets corrected.
 
 TODO:
 * better markings (also on taxiways/parking)
