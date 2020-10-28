@@ -30,7 +30,7 @@ Viele viele Flugplätze...
     LSTA  Raron                   Piste, Taxiways, Parking (nicht komplett), kein Windsack, Textur mit Schnee
     LSGR  Reichenbach             Piste, Taxiways, Parking (nicht komplett), kein Windsack, Textur mit Schnee
     LSGK  Saanen                  Piste, Taxiways (nicht komplett), Parking (falscher Ort), kein Windsack
-    LSZV  Sitterdorf              ?
+    LSZV  Sitterdorf              nur Piste (not drawn)
     LSZK  Speck-Fehraltorf        Piste (Hartbelag), Taxiways, Parking (nicht komplett), Windsack (falscher Ort)
     LSTS  St.Stephan              Piste, Taxiways, Parking, kein Windsack
     LSZW  Thun                    nur Piste (not drawn)
