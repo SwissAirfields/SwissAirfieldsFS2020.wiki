@@ -15,6 +15,12 @@ Known Issues:
 TODO:
 * Runway numbers
 
+## LSPG Kägiswil
+* Roughly "Stage 1" state
+* Excluded high-rise OSM-buildings that littered the area
+
+TODO:
+* better markings (also on taxiways/parking)
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
