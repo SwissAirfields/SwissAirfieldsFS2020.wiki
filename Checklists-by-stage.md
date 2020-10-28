@@ -6,6 +6,7 @@
 * Patch ground texture ([Tutorial](https://www.youtube.com/watch?v=PmABmcftfrk))
 * Runway
     * VASI/PAPI
+    * Markings
 * Aprons
 * Taxiways and Parking ([Tutorial](https://www.youtube.com/watch?v=ekRm-723JhU&t=1061s))
     * Set headings of parkings AFTER connecting to taxiway
