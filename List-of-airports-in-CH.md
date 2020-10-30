@@ -17,7 +17,7 @@ Viele viele Flugplätze...
     LSGT  Gruyeres                nur Piste (not drawn)
     LSZN  Hausen am Albis         Piste, Taxiways, Parking (nicht komplett), Windsack (falscher Ort), kein Com
     LSPG  Kägiswil                -
-    LSGP  La Cote                 nur Piste (not drawn)
+    LSGP  La Cote/Prangins        nur Piste (not drawn)
     LSPL  Langenthal              Piste, Taxiways, Parking (nicht komplett), Windsack (falscher Ort), kein Com
     LSZL  Locarno                 Pisten, Taxiways, Parking (nicht komplett), Windsack (falscher Ort)
     LSML  Lodrino                 Piste, Taxiways, Parking (falscher Ort), Windsack (falscher Ort), Com falsch, unpassende Hochhäuser in Umgebung
