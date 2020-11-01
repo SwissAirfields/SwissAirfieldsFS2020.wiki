@@ -23,6 +23,15 @@ TODO:
 TODO:
 * better markings (also on taxiways/parking)
 
+## LSZT Lommis
+* Roughly "Stage 1" state
+* Includes custom runway markers "flags" in several colours and boundary markers.
+
+TODO:
+* Taxiway markings (dotted line, "motor stop")
+
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
+
+
