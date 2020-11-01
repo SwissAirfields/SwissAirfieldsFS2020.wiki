@@ -13,6 +13,7 @@
     * Fuel type parking
     * Remove ground crew, probability for parked planes, vehicles etc.: ([discussion](https://forums.flightsimulator.com/t/how-do-i-remove-ground-crew/267790/61))
 * Place wind sock(s)
+    * check/alter orientation to 0°
 * Place basic 3d objects
     * airport buildings from stock library ("gen_hangar_xx")
     * polygons for groups of trees
