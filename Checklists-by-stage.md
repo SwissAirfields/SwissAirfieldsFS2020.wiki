@@ -1,5 +1,6 @@
 ## Stage 1 (functional)
 * Exclusion polygon
+    * Exclusion rectangles for specific things like windsocks
 * Airport
     * Properties
     * ToDelete flags
