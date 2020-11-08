@@ -26,13 +26,19 @@ TODO:
 ## LSZT Lommis
 * Roughly "Stage 1" state
 * Includes custom runway markers "flags" in several colours and boundary markers.
+* Working landing-tee
 
 TODO:
 * Taxiway markings (dotted line, "motor stop")
 
+## LSZK Speck-Fehraltorf
+* "Stage 1" state
+* Using metal grid surface for plastic grid
+
 ## LSZI Fricktal-Schupfart
 * "Stage 1" state
 * New boundary markers added
+* Working landing-tee
 
 TODO:
 * Taxiway markings (dotted lines)
