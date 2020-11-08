@@ -50,5 +50,5 @@ Known Issues:
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
-
+* Landing tee needs hysteresis (can flip back and forth in sideways wind)
 
