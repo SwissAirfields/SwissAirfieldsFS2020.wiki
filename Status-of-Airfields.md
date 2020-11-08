@@ -30,6 +30,17 @@ TODO:
 TODO:
 * Taxiway markings (dotted line, "motor stop")
 
+## LSZI Fricktal-Schupfart
+* "Stage 1" state
+* New boundary markers added
+
+TODO:
+* Taxiway markings (dotted lines)
+
+Known Issues:
+* DTM data terrible. Hangar floats in the air on one side. Waiting for world update.
+* Custom runway height profile not precise (Aargau GIS-browser only has 1m resolution)
+
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
