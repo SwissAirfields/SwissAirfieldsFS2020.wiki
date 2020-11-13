@@ -47,6 +47,20 @@ Known Issues:
 * DTM data terrible. Hangar floats in the air on one side. Waiting for world update.
 * Custom runway height profile not precise (Aargau GIS-browser only has 1m resolution)
 
+
+## LSGC Les Eplatures
+* "Stage 1" state
+
+TODO:
+* Custom lines for color coded parking
+* Custom lines for thin "hold short" at all taxiway intersections
+* IFR stuff
+* Night lighting
+* Taxiway signs
+
+Known Issues:
+* Lots of bumps (terraforming tools are a nightmare)
+
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
