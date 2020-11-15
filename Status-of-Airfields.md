@@ -61,6 +61,14 @@ TODO:
 Known Issues:
 * Lots of bumps (terraforming tools are a nightmare)
 
+## LSZQ Bressaucourt
+* "Stage 1" state
+
+TODO:
+* Custom lines for green parking
+* Taxiway signs
+
+
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
