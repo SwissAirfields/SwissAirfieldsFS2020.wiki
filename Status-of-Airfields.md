@@ -50,11 +50,12 @@ Known Issues:
 
 ## LSGC Les Eplatures
 * "Stage 1" state
+* ILS/DME working
 
 TODO:
-* Custom lines for color coded parking
+* Custom lines for color coded parking (currently all red)
 * Custom lines for thin "hold short" at all taxiway intersections
-* IFR stuff
+* IFR waypoints/routes etc.?
 * Night lighting
 * Taxiway signs
 
@@ -63,6 +64,7 @@ Known Issues:
 
 ## LSZQ Bressaucourt
 * "Stage 1" state
+* Working landing tee
 
 TODO:
 * Custom lines for green parking
