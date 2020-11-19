@@ -75,4 +75,4 @@ TODO:
 * Grass needs to be mowed (how?).
 * Fuel type parking always shows (random?) pumps.
 * Landing tee needs hysteresis (can flip back and forth in sideways wind)
-
+* PAPI spacing too wide apart. Can't be changed with stock PAPI.
