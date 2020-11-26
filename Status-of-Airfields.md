@@ -70,6 +70,12 @@ TODO:
 * Custom lines for green parking
 * Taxiway signs
 
+## LSZF Birrfeld
+* "Stage 1" state
+* Working landing tee
+
+TODO:
+* Taxiway signs
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
