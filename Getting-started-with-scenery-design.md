@@ -15,3 +15,25 @@ This is a description of my workflow when creating airfields in the MSFS-SDK. As
 There are more controls, but I find these get you very far. In fact I get so used to them that I keep trying to use them in Google Maps/GIS browsers when switching back and forth between them and the sim.
 
 The WASD controls get reversed once you look down past vertical. This is quite annoying and I think the only remedy is to look back up a bit. Once you have objects placed and selected you notice when you go past vertical when the gizmo-arrows flip around.
+
+### Setting up a new scenery project
+For this task I refer you to this [Tutorial](https://drive.google.com/file/d/1PCzBnFKNLix-i2YC7mUxtPAnxoCsN0cC/view).
+
+Luckily, if you want to work on the Swiss Airfields you won't have to deal with this.
+
+### Downloading/cloning the "Swiss Airfields" source
+If you're familiar with GIT you know what to do - go right ahead.
+
+If you're not familiar with GIT, this might not be the time to learn it. Download the newest source as a zip-file from the "code" page on this Github repository. Unpack it into a location of your fancy.
+
+### Folder structure
+The repository has the following folders:
+* Models (3ds models for markers etc.)
+* Project (Everything to do with the developer mode)
+    * PackageDefinitions (metadata of the package and a thumbnail image)
+    * PackageSources (the sources of the scenery as created in the developer mode)
+    * Packages (the output folder for the scenery after the build process)
+    * _PackageInt (temporary files created in the build project. Not included in the repository)
+
+
+ 
