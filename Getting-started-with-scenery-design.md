@@ -27,13 +27,25 @@ If you're familiar with GIT you know what to do - go right ahead.
 If you're not familiar with GIT, this might not be the time to learn it. Download the newest source as a zip-file from the "code" page on this Github repository. Unpack it into a location of your fancy.
 
 ### Folder structure
-The repository has the following folders:
+The repository contains the following folders:
 * Models (3ds models for markers etc.)
 * Project (Everything to do with the developer mode)
     * PackageDefinitions (metadata of the package and a thumbnail image)
     * PackageSources (the sources of the scenery as created in the developer mode)
     * Packages (the output folder for the scenery after the build process)
-    * _PackageInt (temporary files created in the build project. Not included in the repository)
+    * _PackageInt (temporary files created during the build process. Not included in the repository)
+
+In general the build process processes the source folder and generates the output folder. BUT: There are a few files (see  Services/LivingWorld) that must be manually created in the output folder. A build process must be started afterwards so that these files get included in the "layout.json" file. Extra danger: These files get deleted on a "clean" or even when you press the wrong build button. So keep a copy of these files (or commit them before building).
+
+### Opening the project/project structure
+1. Click on "Open Project..." in the menu bar and open the file SwissAirfieldProject.xml out of the project root folder. This opens the project editor and the inspector.
+
+### Additional Software/Tools
+* 3d Modeling: I used 3ds max. Blender is also supported (and free). The MSFS SDK installs plugins for exporting models in gltf-format and FS-specific materials. The materials never showed up in 3ds max for me. But the exported models seem to work anyway just using normal 3ds materials. I wouldn't start any extensive modeling before solving this though.
+* Good text editor of your choice (I use notepad++)
+* Image editor (Gimp, Photoshop...). For creating custom markings and textures. When creating the composite texture map for the ski tracks on the glacier strips I found Gimp had superior capabilities in rearranging the color channels.
+* Bump map to normal map converter ([online tool](https://cpetry.github.io/NormalMap-Online/)) - I used the normal maps for the ski tracks but there might be other uses.
+
 
 
  
