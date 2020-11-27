@@ -8,9 +8,9 @@ This is a description of my workflow when creating airfields in the MSFS-SDK. As
 ### Familiarize yourself with the developer camera
 * Start a free flight, get parked somewhere handy and enter pause/active pause. Then start the developer camera from the menu bar.
 * Use the following controls to steer the camera:
-** WASD to move the camera in the horizontal plane
-** Alt + Mouse to Pan/Orbit the camera
-** Mousewheel to move the camera forward/backward on the axis where it's pointing. Use this to change the camera's height when it is pointing downwards.
+    * WASD to move the camera in the horizontal plane
+    * Alt + Mouse to Pan/Orbit the camera
+    * Mousewheel to move the camera forward/backward on the axis where it's pointing. Use this to change the camera's height when it is pointing downwards.
 
 There are more controls, but I find these get you very far. In fact I get so used to them that I keep trying to use them in Google Maps/GIS browsers when switching back and forth between them and the sim.
 
