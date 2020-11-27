@@ -38,7 +38,11 @@ The repository contains the following folders:
 In general the build process processes the source folder and generates the output folder. BUT: There are a few files (see  Services/LivingWorld) that must be manually created in the output folder. A build process must be started afterwards so that these files get included in the "layout.json" file. Extra danger: These files get deleted on a "clean" or even when you press the wrong build button. So keep a copy of these files (or commit them before building).
 
 ### Opening the project/project structure
-1. Click on "Open Project..." in the menu bar and open the file SwissAirfieldProject.xml out of the project root folder. This opens the project editor and the inspector.
+1. Click on "Open Project..." in the menu bar and open the file SwissAirfieldProject.xml out of the project root folder. This opens the "project editor" and the "inspector".
+2. In the project editor extend the only node (sc-airport-swiss-airfields). The next level shows the "asset packages". There are asset packages for each airfield, one for materials, one for common custom models "assets" and one for each SimObject (the landing tees).
+3. Highlight one of the airfields (ideally the one you're parked at) and click on the "Load in Editor" button in the inspector window. Apart from loading the actual airfield data this brings up a lot of extra windows.
+4. Arrange the windows, dock them along the sides, then click on "save settings" in the main menu.
+5. Ready to edit
 
 ### Additional Software/Tools
 * 3d Modeling: I used 3ds max. Blender is also supported (and free). The MSFS SDK installs plugins for exporting models in gltf-format and FS-specific materials. The materials never showed up in 3ds max for me. But the exported models seem to work anyway just using normal 3ds materials. I wouldn't start any extensive modeling before solving this though.
