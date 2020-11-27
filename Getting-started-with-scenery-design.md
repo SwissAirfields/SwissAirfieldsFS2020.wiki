@@ -48,7 +48,7 @@ In general the build process processes the source folder and generates the outpu
 * 3d Modeling: I used 3ds max. Blender is also supported (and free). The MSFS SDK installs plugins for exporting models in gltf-format and FS-specific materials. The materials never showed up in 3ds max for me. But the exported models seem to work anyway just using normal 3ds materials. I wouldn't start any extensive modeling before solving this though.
 * Good text editor of your choice (I use notepad++)
 * Image editor (Gimp, Photoshop...). For creating custom markings and textures. When creating the composite texture map for the ski tracks on the glacier strips I found Gimp had superior capabilities in rearranging the color channels.
-* Bump map to normal map converter ([online tool](https://cpetry.github.io/NormalMap-Online/)) - I used the normal maps for the ski tracks but there might be other uses.
+* Bump map to normal map converter ([online tool](https://cpetry.github.io/NormalMap-Online/)) - I used the normal maps for the ski tracks but there might be other uses. The bump map approach seems good enough for the ski tracks. I know nothing about the more sophisticated ways to create better quality normal maps.
 
 
 
