@@ -85,4 +85,48 @@ Snow: When snow is added in the weather settings this seems to:
 * Doesn't alter the normal maps. Structures on the ground are also visible on top of the snow.
 * Replace the fine grain surface texture with "snow"
 
+## Airport editing
+TODO
+
+
+
+## Special topics
+### Tracks on snow
+As used for ski tracks on glacier strips
+
+A square apron with a 2048x2048 pixel material is used. I made some experiments using custom painted lines which somewhat worked (normal maps) but I didn't take it further yet (only the narrow lines get rendered curved, so each ski would need a separate line).
+
+For our material we need an Albedo texture and a Normal/Roughness/Metal texture. 
+1. We start by creating a bump map as the basis of the normal map. Create a white 2048 pixel image and use gray and black to draw on it. The darker the color the deeper the indentation.
+2. Generate a normal map out of the bump map. I used this [service](https://cpetry.github.io/NormalMap-Online/). The settings need to be "invert G(reen)" and the strength can be quite low - especially if dark colors were used in the bump map.
+3. Flip the normal map horizontally (Gimp) as the materials are getting displayed mirrored for some reason.
+4. Shuffle the color channels
+The created normal map has the color channels assigned as follows:
+* R: Normal x
+* G: Normal y
+* B: Normal z
+* A: Unused
+The Normal/Roughness/Metal composite map wants the channels to be arranged like this:
+* R: Metal (?)
+* G: Normal x
+* B: Roughness (?)
+* A: Normal y
+Using Gimp convert the channels to layers (Menu Colors > Components > Decompose > Model: RGBA)
+* The layer called "alpha" needs to be filled with solid black (will be metalness)
+* The layer called "blue" needs to be filled with solid white (will be roughness)
+Convert the layers back to channels (Menu Colors > Components > Compose)
+* Model RGBA
+* Red --> alpha
+* Green --> red
+* blue --> blue
+* alpha --> green
+Save this image as png. It will be used as the second texture in the FS material editor.
+5. Create the albedo texture out of the bump map
+* Select the color range white (with low tolerance)
+* Make the selection transparent (delete)
+* invert the selection
+* fill this with a suitable/snowy color. This will only be visible when snow is not turned on in the weather settings.
+* save as png. This will be the albedo map in the material editor.
+6. Create the material and use it with an apron ([tutorial video](https://www.youtube.com/watch?v=yI5iZCrkjVc&t=186s)).
+
 
