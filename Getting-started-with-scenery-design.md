@@ -5,7 +5,7 @@ This is a description of my workflow when creating airfields in the MSFS-SDK. As
 1. In the Simulator bring up the options menu and switch on "developer mode" in the general >> developer section. This should bring up a menu bar at the top of the screen. You can always leave developer mode by switching it off in the same place in the menu or simply "Exit [DevMode]" from the menu bar.
 2. In the menu bar under "help" there is a menu item that lets you download the installer for the SDK. I think for simple scenery design tasks this is optional. It contains mainly (sparse) documentation, samples and plugins/materials for 3ds max and Blender.
 
-### Familiarize yourself with the developer camera
+### Using the developer camera
 * Start a free flight, get parked somewhere handy and enter pause/active pause. Then start the developer camera from the menu bar.
 * Use the following controls to steer the camera:
     * WASD to move the camera in the horizontal plane
