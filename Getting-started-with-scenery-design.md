@@ -73,6 +73,7 @@ Measuring capabilities in the editor are limited.
 There seem to be (at least) two layers of ground texture that get blended together when rendering: 
 * A somewhat coarse specific texture with everything we place on the ground. It seems to get pre-composited in 2D (when?).
 * A very high resolution tileable texture "surface" (the pebbles in the asphalt)
+
 Both layers seem to have the usual set of PBR texture maps (the documentation says "metallicness" is not used on the ground though).
 
 I'm not sure how much the resolution of the coarse texture can be adjusted in the graphics settings. But it seems to be too low for things like small text. Even painted lines can sometimes look jaggy at the edges. So it makes no sense to have ultra high resolution textures to place on the ground.
