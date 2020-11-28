@@ -120,14 +120,14 @@ Using Gimp convert the channels to layers (Menu Colors > Components > Decompose 
 
 Convert the layers back to channels (Menu Colors > Components > Compose)
 * Model RGBA
-* Red --> alpha
-* Green --> red
-* blue --> blue
-* alpha --> green
+* Red <-- alpha
+* Green <-- red
+* blue <-- blue
+* alpha <-- green
 
 Save this image as png. It will be used as the second texture in the FS material editor.
 
-5. Create the albedo texture out of the bump map
+5. Create the albedo texture (with alpha) out of the bump map
 * Select the color range white (with low tolerance)
 * Make the selection transparent (delete)
 * invert the selection
