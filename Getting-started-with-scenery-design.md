@@ -106,20 +106,24 @@ The created normal map has the color channels assigned as follows:
 * G: Normal y
 * B: Normal z
 * A: Unused
+
 The Normal/Roughness/Metal composite map wants the channels to be arranged like this:
 * R: Metal (?)
 * G: Normal x
 * B: Roughness (?)
 * A: Normal y
+
 Using Gimp convert the channels to layers (Menu Colors > Components > Decompose > Model: RGBA)
 * The layer called "alpha" needs to be filled with solid black (will be metalness)
 * The layer called "blue" needs to be filled with solid white (will be roughness)
+
 Convert the layers back to channels (Menu Colors > Components > Compose)
 * Model RGBA
 * Red --> alpha
 * Green --> red
 * blue --> blue
 * alpha --> green
+
 Save this image as png. It will be used as the second texture in the FS material editor.
 5. Create the albedo texture out of the bump map
 * Select the color range white (with low tolerance)
