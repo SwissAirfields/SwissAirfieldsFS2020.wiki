@@ -1,6 +1,6 @@
 This is a description of my workflow when creating airfields in the MSFS-SDK. As I'm no professional scenery developer this might not be the best workflow, but it's what I've learned in the past months creating a handful of airfields for the "Swiss Airfields" scenery package. I hope somebody might find it useful.
 
-## Getting set up and general topics
+## Getting set up
 ### Enter developer mode / install SDK
 1. In the Simulator bring up the options menu and switch on "developer mode" in the general >> developer section. This should bring up a menu bar at the top of the screen. You can always leave developer mode by switching it off in the same place in the menu or simply "Exit [DevMode]" from the menu bar.
 2. In the menu bar under "help" there is a menu item that lets you download the installer for the SDK. I think for simple scenery design tasks this is optional. It contains mainly (sparse) documentation, samples and plugins/materials for 3ds max and Blender.
@@ -51,5 +51,22 @@ In general the build process processes the source folder and generates the outpu
 * Bump map to normal map converter ([online tool](https://cpetry.github.io/NormalMap-Online/)) - I used the normal maps for the ski tracks but there might be other uses. The bump map approach seems good enough for the ski tracks. I know nothing about the more sophisticated ways to create better quality normal maps.
 
 
+## General editing topics
+### Source data/research
+Google maps is wonderful. But don't rely on it exclusively. Airfields change often and the aerial imagery might be outdated. Most Kantone have their own GIS-Browsers with more up to date and higher resolution ortho photos. Try to find out which is newest - in the case of LSZF it was actually Google maps.
+
+There is also the [national GIS browser](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo.zeitreihen,ch.bfs.gebaeude_wohnungs_register,ch.bav.haltestellen-oev,ch.swisstopo.swisstlm3d-wanderwege,ch.swisstopo.swissimage-product&layers_opacity=1,1,1,0.8,1&layers_visibility=false,false,false,false,true&layers_timestamp=18641231,,,,current&E=2700275.18&N=1263536.85&zoom=9) which seems really good and even shows a height profile when you draw a line - great for the runway profile.
+
+When using photos and videos from the internet as a reference also be aware of their date and what has changed since.
+
+### Accuracy, measuring and coordinates
+Measuring capabilities in the editor are limited. 
+* There is a "ruler" in the "windows"-menu but it seems cumbersome and I haven't figured out how to use it.
+* A square apron can be used to cross check distances. When created it is 30x30m. Drag the edge handles to resize it (using the snap function in the "Gizmo" window) to the desired width/length BEFORE rotating it and placing it. Use the texture on the surface as reference, not the boundary line (which is often above or below the ground and therefore distorted).
+* As of late I have started to strictly transfer WGS84 coordinates from Google maps or a GIS browser and not just trace along the ground texture in the sim. It's tedious and a lot of work but the results are much more accurate. While I trust the GIS browsers more in terms of accuracy, Google maps seems to have better precision (six fractional digits). 
+    * In some GIS browsers it seems impossible to get the WGS84 coordinates of a point. 
+    * In Google maps it's several clicks until you get a copyable display (Place marker, then click on coordinates link at the bottom, then copy data from left side bar)
+    * In the FS enter the data in the lat/long fields of the Gizmo-Window. Use it to place points of an apron, taxiways, lines, scenery objects etc.
+    * The ground texture in FS might not align exactly to the transferred coordinates. I assume the fault lies with the FS data and a world update might improve that. If visually at all possible I therefore give precedence to the external data (runway markers on grass are a good example where this is not viable).
 
  
