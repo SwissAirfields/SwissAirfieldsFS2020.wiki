@@ -66,7 +66,14 @@ A runway has many properties to fill in ("primary" is the direction given by the
         * make a pass through the points (from high to low!) to set their horizontal positions - ignore the funky things that are happening
         * make another pass (any direction) to set the elevation data (use "auto adapt canvas" if you're interested in the curve)
     * play with the falloff distance. Remember that additional terraforming can be done using more rectangles or polygons later - but it's not going to be fun.
- 
+* Vasi
+    * If applicable enable the correct variant of PAPI or VASI and place them roughly. Fine placing will only be done once the runway is fine placed (the vasis move along).
+    * set the pitch according to the AD-info
+    * try to set the spacing. So far this seems to only work for VASIs, not PAPIs
+* Runway start
+    * these are the runway spawn points. Place and orient them as needed. Might have to be redone after fine placing of runway.
+
+
 
 
 
