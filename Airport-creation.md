@@ -35,10 +35,39 @@ Process:
 * place the airport object somewhere suitable (center of the main runway or reference coordinates of the AD-Info).
 * Properties:
     * fill out all the info (ICAO code, region etc.)
-    * under "toDelete" tick everything that this scenery is going to replace (it's similar to the "exclude" of the perimeter-polygon)
+    * under "toDelete" tick everything that this scenery is going to replace (it's similar to the "exclude" of the perimeter-polygon). Be aware that exclude plus toDelete still don't remove everything. Windsocks for instance survive both of these and need to be removed using an "ExclusionRectangle"-object.
     * objectTestRadius can be reduced for small airfields but I'm not sure whether there's any advantage (performance optimization?)
     * magnetic variance from AD-info
 
 When done click "save scenery" in scenery editor window. Name it <ICAO code>. Subsequently click "save scenery" often (after adding or changing things).
+
+## Add and position runway(s)
+Add a runway object - choosing the smaller of the two heading numbers unless there is something like a "primary". 
+
+A runway has many properties to fill in ("primary" is the direction given by the chosen runway number, "secondary" the opposite direction):
+* Configuration
+    * Heading: Orient and position runway roughly at this stage
+    * length and width from AD-info
+    * pattern altitude form VAC (convert to meters)
+    * designator (left/right/center) if there are several runways with the same heading
+    * adjust pattern side if necessary and possible take-off or landing restrictions
+*Materials
+    * Add a material by drag and drop from the material editor. Even if it is set transparent - it will possibly affect rolling behaviour and sounds later.
+* Markings
+   * configure as needed
+   * also configure settings under "pavements" (displaced thresholds etc.)
+   * the markings are not very flexible. There are things that might have to be drawn on manually later if the standard markings look wrong.
+* Terraforming
+    * click "add profile"
+    * if the AD-info doesn't contain information about the profile get the data from a GIS browser ([maps of switzerland](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo.zeitreihen,ch.bfs.gebaeude_wohnungs_register,ch.bav.haltestellen-oev,ch.swisstopo.swisstlm3d-wanderwege,ch.swisstopo.swissimage-product,KML%7C%7Chttps:%2F%2Fpublic.geo.admin.ch%2FayZPyNwZRM6P3w7tePGubQ&layers_opacity=1,1,1,0.8,1,1&layers_visibility=false,false,false,false,true,true&layers_timestamp=18641231,,,,current,&E=2572353.73&N=1178278.20&zoom=10) can plot a profile of a drawn line)
+    * In the profile editor window work primarily in the "current point settings" section.
+        * add the desired number of points using the "add new point" button
+        * use the "current point index" spinner to cycle through the points
+        * make a pass through the points (from high to low!) to set their horizontal position
+        * make another pass (any direction) to set the elevation data
+
+
+
+
 
 
