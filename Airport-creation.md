@@ -64,7 +64,7 @@ A runway has many properties to fill in ("primary" is the direction given by the
         * add the desired number of points using the "add new point" button (clicking in the curve preview to place them)
         * use the "current point index" spinner to cycle through the points
         * make a pass through the points (from high to low!) to set their horizontal positions - ignore the funky things that are happening
-        * make another pass (any direction) to set the elevation data
+        * make another pass (any direction) to set the elevation data (use "auto adapt canvas" if you're interested in the curve)
 
 
 
