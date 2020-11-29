@@ -61,9 +61,9 @@ A runway has many properties to fill in ("primary" is the direction given by the
     * click "add profile"
     * if the AD-info doesn't contain information about the profile get the data from a GIS browser ([maps of switzerland](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo.zeitreihen,ch.bfs.gebaeude_wohnungs_register,ch.bav.haltestellen-oev,ch.swisstopo.swisstlm3d-wanderwege,ch.swisstopo.swissimage-product,KML%7C%7Chttps:%2F%2Fpublic.geo.admin.ch%2FayZPyNwZRM6P3w7tePGubQ&layers_opacity=1,1,1,0.8,1,1&layers_visibility=false,false,false,false,true,true&layers_timestamp=18641231,,,,current,&E=2572353.73&N=1178278.20&zoom=10) can plot a profile of a drawn line)
     * In the profile editor window work primarily in the "current point settings" section.
-        * add the desired number of points using the "add new point" button
+        * add the desired number of points using the "add new point" button (clicking in the curve preview to place it)
         * use the "current point index" spinner to cycle through the points
-        * make a pass through the points (from high to low!) to set their horizontal position
+        * make a pass through the points (from high to low!) to set their horizontal positions
         * make another pass (any direction) to set the elevation data
 
 
