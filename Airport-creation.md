@@ -22,7 +22,7 @@ This polygon encloses the airfield. Not sure what the exact purpose is of this, 
 * Once the polygon is done it should be locked in position using its context menu (this polygon often gets accidentally selected)
 * Save the polygon using the "save scenery" button. The polygons go into a separate file (actually a set of files with different extensions) from the rest of the scenery. I call the file <ICAO>-perimeter - even though other polygons go into it as well.
 
-## Create an airport object
+## 3. Create an airport object
 An airport object:
 * has a position but is not visible
 * is a container for all objects of the airport (except polygons and scenery objects)
@@ -41,7 +41,7 @@ Process:
 
 When done click "save scenery" in scenery editor window. Name it <ICAO code>. Subsequently click "save scenery" often (after adding or changing things).
 
-## Add and position runway(s)
+## 4. Add and position runway(s)
 Add a runway object - choosing the smaller of the two heading numbers unless there is something like a "primary". 
 
 A runway has many properties to fill in ("primary" is the direction given by the chosen runway number, "secondary" the opposite direction):
@@ -73,9 +73,10 @@ A runway has many properties to fill in ("primary" is the direction given by the
 * Runway start
     * these are the runway spawn points. Place and orient them as needed. Might have to be redone after fine placing of runway.
 
-
-
-
+### Positioning
+* Place four small scenery objects (for instance "Taxi_Light_02") for the corners of the runway. Then position them by transferring coordinates from Google maps or a GIS browser.
+* Nudge the runway onto place by carefully moving it and adjusting its heading numerically
+* The width might have to be increased by half a meter or so as the runway sides have a fixed falloff (blur) to the inside.
 
 
 
