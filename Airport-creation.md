@@ -81,4 +81,11 @@ A runway has many properties to fill in ("primary" is the direction given by the
 * Fine place the VASI/PAPI
 * Lock the runway in position
 
+## 5. Terraforming
+Especially for airfields that are in hilly terrain: 
+* Set the terraforming falloff of the runway to a small number (10) to see how it differs from the surrounding terrain. 
+* Use rectangle and polygon objects for additional terraforming. Rectangles can have a height profile like the runway. 
+* In order to get a taxiway to match the runway level a Rectangle with same length and same profile as the runway could be placed next to it or under it. The profile might have to be fudged a bit manually, because oddly the two identical profiles rarely match.
+* polygons can only create a plateau.
+* Generally don't waste too much time on it. One day we should have the ability to import elevation data.
 
