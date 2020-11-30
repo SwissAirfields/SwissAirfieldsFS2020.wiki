@@ -77,6 +77,8 @@ A runway has many properties to fill in ("primary" is the direction given by the
 * Place four small scenery objects (for instance "Taxi_Light_02") for the corners of the runway. Then position them by transferring coordinates from Google maps or a GIS browser.
 * Nudge the runway onto place by carefully moving it and adjusting its heading numerically
 * The width might have to be increased by half a meter or so as the runway sides have a fixed falloff (blur) to the inside.
-
+* Place and orient the runway starts (spawn points)
+* Fine place the VASI/PAPI
+* Lock the runway in position
 
 
