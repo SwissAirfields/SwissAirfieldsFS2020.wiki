@@ -1,10 +1,10 @@
-## LSZV Sitterdorf
+## LSZV Sitterdorf (reworked in v0.11)
 * Roughly "Stage 1" state
+* Working landing tee
 * Includes custom runway markers "flags"
 
 TODO:
 * Taxiway names (with custom taxiway signs)
-* Cleanup taxiway ends
 
 Known Issues:
 * PAPI spacing too wide apart. Can't be changed with stock PAPI.
@@ -76,6 +76,15 @@ TODO:
 
 TODO:
 * Taxiway signs
+
+## LSGE Ecuvillens
+* "Stage 1" state
+* Working landing tee
+* Taxiway lights but no runway lights (removed them again because they are always on and dominating in daylight).
+
+TODO:
+* Taxiway signs
+* Maybe custom runway lights?
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
