@@ -103,3 +103,4 @@ Known Issues:
 * Fuel type parking always shows (random?) pumps.
 * Landing tee needs hysteresis (can flip back and forth in sideways wind)
 * PAPI spacing too wide apart. Can't be changed with stock PAPI.
+* Available runway lighting options not suitable for small airfields. Always on (and dominating even in daylight). Automatic distribution of lights not realistic for small fields.
