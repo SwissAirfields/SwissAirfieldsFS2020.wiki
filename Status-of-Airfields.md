@@ -2,6 +2,7 @@
 * Roughly "Stage 1" state
 * Working landing tee
 * Includes custom runway markers "flags"
+* Real world coordinates
 
 TODO:
 * Taxiway names (with custom taxiway signs)
@@ -46,11 +47,12 @@ TODO:
 Known Issues:
 * DTM data terrible. Hangar floats in the air on one side. Waiting for world update.
 * Custom runway height profile not precise (Aargau GIS-browser only has 1m resolution)
-
+* The airfield is aligned to ground textures. The ground textures are quite a few meters off real world data (see OSM restaurant building). Will have to be re-done once we get better ground textures.
 
 ## LSGC Les Eplatures
 * "Stage 1" state
 * ILS/DME working
+* Real world coordinates
 
 TODO:
 * Custom lines for color coded parking (currently all red)
@@ -65,6 +67,7 @@ Known Issues:
 ## LSZQ Bressaucourt
 * "Stage 1" state
 * Working landing tee
+* Real world coordinates
 
 TODO:
 * Custom lines for green parking
@@ -81,10 +84,19 @@ TODO:
 * "Stage 1" state
 * Working landing tee
 * Taxiway lights but no runway lights (removed them again because they are always on and dominating in daylight).
+* Real world coordinates
 
 TODO:
 * Taxiway signs
 * Maybe custom runway lights?
+
+## LSZE Bad Ragaz
+* "Stage 1" state
+* Real world coordinates
+
+Known Issues:
+* Grass parking taxiways difficult to see when on ground
+
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
