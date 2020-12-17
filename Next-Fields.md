@@ -1,0 +1,16 @@
+## Work pipeline...
+By mentions in comments section on flightsim.to or microsoft forum. 
+
+### Airfields
+* LSGY Yverdon-les-bains (karisma68)
+    * looks nice. probably one of the next ones.
+* LSGB Bex (karisma68)
+* LSGT Gruyeres (Gberthe)
+* LSPV Wangen-Lachen (Pauliwk11)
+* LSZU Buttwil (THEOLI4D)
+    * had a look at it a while ago. The crumbling styrofoam blocks and overturned washing baskets give me the creeps. Would need closeup photos and measurements.
+
+### High altitude fields
+* Theodul-Gletscher (Dready1906)
+* Mürren-Blumental Winterlandeplatz (Dready1906)
+    * started
