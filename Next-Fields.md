@@ -7,6 +7,7 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSGB Bex (karisma68)
 * LSGT Gruyeres (Gberthe)
 * LSPV Wangen-Lachen (Pauliwk11)
+* LSZN Hausen am Albis (ue09387)
 * LSZU Buttwil (THEOLI4D)
     * had a look at it a while ago. The crumbling styrofoam blocks and overturned washing baskets give me the creeps. Would need closeup photos and measurements.
 
