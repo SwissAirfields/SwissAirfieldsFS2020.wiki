@@ -3,11 +3,13 @@ By mentions in comments section on flightsim.to or microsoft forum.
 
 ### Airfields
 * LSGY Yverdon-les-bains (karisma68)
-    * looks nice. probably one of the next ones.
+    * started
 * LSGB Bex (karisma68)
 * LSGT Gruyeres (Gberthe)
 * LSPV Wangen-Lachen (Pauliwk11)
 * LSZN Hausen am Albis (ue09387)
+* LSZO Beromünster (swissintl)
+* LSGN Neuchatel (Gberthe)
 * LSZU Buttwil (THEOLI4D)
     * had a look at it a while ago. The crumbling styrofoam blocks and overturned washing baskets give me the creeps. Would need closeup photos and measurements.
 
