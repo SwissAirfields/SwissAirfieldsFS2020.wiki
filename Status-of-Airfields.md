@@ -93,10 +93,21 @@ TODO:
 ## LSZE Bad Ragaz
 * "Stage 1" state
 * Real world coordinates
+* Working landing tee
+
+Known Issues:
+* The rows of trees are "Conifers". There is no vegetation type that can reproduce the uniform rows around this airfield.
+
+## LSGY Yverdon-les-bains
+* "Stage 1" state
+* Real world coordinates
 
 Known Issues:
 * Grass parking taxiways difficult to see when on ground
 
+TODO:
+* Taxiway signs
+* Lights
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
