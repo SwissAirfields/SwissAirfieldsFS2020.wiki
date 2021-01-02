@@ -2,10 +2,8 @@
 By mentions in comments section on flightsim.to or microsoft forum. 
 
 ### Airfields
-* LSGY Yverdon-les-bains (karisma68)
-    * started
 * LSGB Bex (karisma68)
-* LSGT Gruyeres (Gberthe)
+* LSGT Gruyeres (Gberthe, Dready1906)
 * LSPV Wangen-Lachen (Pauliwk11)
 * LSZN Hausen am Albis (ue09387)
 * LSZO Beromünster (swissintl)
