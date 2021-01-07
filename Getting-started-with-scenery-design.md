@@ -68,6 +68,7 @@ Measuring capabilities in the editor are limited.
     * In Google maps it's several clicks until you get a copyable display (Place marker, then click on coordinates link at the bottom, then copy data from left side bar)
     * In the FS enter the data in the lat/long fields of the Gizmo-Window. Use it to place points of an apron, taxiways, lines, scenery objects etc.
     * The ground texture in FS might not align exactly to the transferred coordinates. I assume the fault lies with the FS data and a world update might improve that. If visually at all possible I therefore give precedence to the external data (runway markers on grass are a good example where this is not viable).
+    * New: I wrote a little tool that speeds up the coordinate transfer into FS tremendously. 1. It observes the clipboard for coordinate pairs (in various formats when copying from GIS/Google Maps) and adds them to a list. 2. It listens to the use of Ctrl-V and then injects the next single coordinate value from the list into the clipboard (for insertion in FS). It works quite well but isn't good enough quality to make available publicly.
 
 ### Ground texturing (my observations)
 There seem to be (at least) two layers of ground texture that get blended together when rendering: 
