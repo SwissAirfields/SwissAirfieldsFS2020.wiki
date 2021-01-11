@@ -11,6 +11,7 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSZO Beromünster (swissintl)
 * LSGN Neuchatel (Gberthe)
 * LSZP Biel-Kappelen (muehlema1)
+* LSPF Schaffhausen (swiss)
 * LSZU Buttwil (THEOLI4D)
     * had a look at it a while ago. The crumbling styrofoam blocks and overturned washing baskets give me the creeps. Would need closeup photos and measurements.
 
