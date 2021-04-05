@@ -8,7 +8,7 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSZN Hausen am Albis (ue09387)
 * LSPL Langenthal (renatoflug)
 * LSZG Grenchen (renatoflug)
-* LSZO Beromünster (swissintl)
+* LSZO Beromünster (swissintl, Testuser1)
 * LSGN Neuchatel (Gberthe)
 * LSZP Biel-Kappelen (muehlema1)
 * LSPF Schaffhausen (swiss, Removebeforefly)
