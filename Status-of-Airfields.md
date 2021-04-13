@@ -74,11 +74,15 @@ TODO:
 * Taxiway signs
 
 ## LSZF Birrfeld
-* "Stage 1" state
+* Custom Buildings work in Progress (Hangars 3,4,5 and Restaurant)
+* Detailed ground design
 * Working landing tee
+* "semi custom" windsock
 
 TODO:
 * Taxiway signs
+* more buildings
+* more decorations
 
 ## LSGE Ecuvillens
 * "Stage 1" state
@@ -108,6 +112,17 @@ Known Issues:
 TODO:
 * Taxiway signs
 * Lights
+
+## LSGT Gruyere
+* "Stage 1" state
+* Real world coordinates
+* Working landing tee
+* Custom painted lines (also on perfo-tiles)
+* Custom taxiway marker (positions?)
+
+TODO:
+* custom runway markers
+* custom run-up signs
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
