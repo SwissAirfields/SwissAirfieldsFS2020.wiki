@@ -25,12 +25,10 @@ TODO:
 * better markings (also on taxiways/parking)
 
 ## LSZT Lommis
-* Roughly "Stage 1" state
+* "Stage 2" state
 * Includes custom runway markers "flags" in several colours and boundary markers.
 * Working landing-tee
-
-TODO:
-* Taxiway markings (dotted line, "motor stop")
+* Custom painted lines (dotted taxiway line, "motor stop")
 
 ## LSZK Speck-Fehraltorf
 * "Stage 1" state
@@ -52,11 +50,9 @@ Known Issues:
 ## LSGC Les Eplatures
 * "Stage 1" state
 * ILS/DME working
-* Real world coordinates
+* Custom painted lines
 
 TODO:
-* Custom lines for color coded parking (currently all red)
-* Custom lines for thin "hold short" at all taxiway intersections
 * IFR waypoints/routes etc.?
 * Night lighting
 * Taxiway signs
@@ -74,7 +70,7 @@ TODO:
 * Taxiway signs
 
 ## LSZF Birrfeld
-* Custom Buildings work in Progress (Hangars 3,4,5 and Restaurant)
+* Custom Buildings work in Progress (Hangars 3,4,5, Workshop and Restaurant)
 * Detailed ground design
 * Working landing tee
 * "semi custom" windsock
@@ -123,6 +119,15 @@ TODO:
 TODO:
 * custom runway markers
 * custom run-up signs
+
+## LSZN Hausen am Albis
+* "Stage 1" state
+* Real world coordinates
+* (Custom) Working landing tee
+* Custom painted lines
+
+TODO:
+* Markings on grass runway
 
 ## Known Issues all airfields
 * Grass needs to be mowed (how?).
