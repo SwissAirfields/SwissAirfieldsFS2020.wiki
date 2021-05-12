@@ -5,12 +5,11 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSGB Bex (karisma68)
 * LSPV Wangen-Lachen (Pauliwk11)
 * LSPL Langenthal (renatoflug)
-* LSZG Grenchen (renatoflug)
+* LSZG Grenchen (renatoflug, Boeing 738)
 * LSZO Beromünster (swissintl, Testuser1)
 * LSGN Neuchatel (Gberthe)
 * LSZP Biel-Kappelen (muehlema1)
 * LSPF Schaffhausen (swiss, Removebeforefly)
-* LSZG Grenchen (Boeing 738)
 * LSZU Buttwil (THEOLI4D)
 
 
