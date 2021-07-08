@@ -11,6 +11,9 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSZP Biel-Kappelen (muehlema1)
 * LSPF Schaffhausen (swiss, Removebeforefly)
 * LSZU Buttwil (THEOLI4D)
+* LSMD Dübendorf (Schoch)
+* LSMF Mollis (Adoga)
+* LSTB Bellechasse (popapig)
 
 
 ### High altitude fields
