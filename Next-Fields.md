@@ -12,7 +12,7 @@ By mentions in comments section on flightsim.to or microsoft forum.
 * LSPF Schaffhausen (swiss, Removebeforefly)
 * LSZU Buttwil (THEOLI4D)
 * LSMD Dübendorf (Schoch)
-* LSMF Mollis (Adoga)
+* LSMF Mollis (Adoga, wev01, kekela)
 * LSTB Bellechasse (popapig)
 
 
