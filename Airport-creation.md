@@ -58,14 +58,16 @@ A runway has many properties to fill in ("primary" is the direction given by the
    * also configure settings under "pavements" (displaced thresholds etc.)
    * the markings are not very flexible. There are things that might have to be drawn on manually later if the standard markings look wrong.
 * Terraforming
-    * click "add profile"
-    * if the AD-info doesn't contain information about the profile get the data from a GIS browser ([maps of switzerland](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo.zeitreihen,ch.bfs.gebaeude_wohnungs_register,ch.bav.haltestellen-oev,ch.swisstopo.swisstlm3d-wanderwege,ch.swisstopo.swissimage-product,KML%7C%7Chttps:%2F%2Fpublic.geo.admin.ch%2FayZPyNwZRM6P3w7tePGubQ&layers_opacity=1,1,1,0.8,1,1&layers_visibility=false,false,false,false,true,true&layers_timestamp=18641231,,,,current,&E=2572353.73&N=1178278.20&zoom=10) can plot a profile of a drawn line)
-    * In the profile editor window work primarily in the "current point settings" section.
-        * add the desired number of points using the "add new point" button (clicking in the curve preview to place them)
-        * use the "current point index" spinner to cycle through the points
-        * make a pass through the points (from high to low!) to set their horizontal positions - ignore the funky things that are happening
-        * make another pass (any direction) to set the elevation data (use "auto adapt canvas" if you're interested in the curve)
-    * play with the falloff distance. Remember that additional terraforming can be done using more rectangles or polygons later - but it's not going to be fun.
+    * the points below describe the "old way". For a method that's probably better in most cases go [here](../Runway-conforming-to-terrain) (Point 3)
+    * if you choose to stick with profiles go on with the points below    
+        * click "add profile"
+        * if the AD-info doesn't contain information about the profile get the data from a GIS browser ([maps of switzerland](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo.zeitreihen,ch.bfs.gebaeude_wohnungs_register,ch.bav.haltestellen-oev,ch.swisstopo.swisstlm3d-wanderwege,ch.swisstopo.swissimage-product,KML%7C%7Chttps:%2F%2Fpublic.geo.admin.ch%2FayZPyNwZRM6P3w7tePGubQ&layers_opacity=1,1,1,0.8,1,1&layers_visibility=false,false,false,false,true,true&layers_timestamp=18641231,,,,current,&E=2572353.73&N=1178278.20&zoom=10) can plot a profile of a drawn line)
+        * In the profile editor window work primarily in the "current point settings" section.
+            * add the desired number of points using the "add new point" button (clicking in the curve preview to place them)
+            * use the "current point index" spinner to cycle through the points
+            * make a pass through the points (from high to low!) to set their horizontal positions - ignore the funky things that are happening
+            * make another pass (any direction) to set the elevation data (use "auto adapt canvas" if you're interested in the curve)
+        * play with the falloff distance. Remember that additional terraforming can be done using more rectangles or polygons later - but it's not going to be fun.
 * Vasi
     * If applicable enable the correct variant of PAPI or VASI and place them roughly. Fine placing will only be done once the runway is fine placed (the vasis move along).
     * set the pitch according to the AD-info
@@ -81,7 +83,7 @@ A runway has many properties to fill in ("primary" is the direction given by the
 * Fine place the VASI/PAPI
 * Lock the runway in position
 
-## 5. Terraforming
+## 5. Terraforming (should be largely obsolete with better meshes - CGL DEM or after World Update)
 Especially for airfields that are in hilly terrain: 
 * Set the terraforming falloff of the runway to a small number (10) to see how it differs from the surrounding terrain. 
 * Use rectangle and polygon objects for additional terraforming. Rectangles can have a height profile like the runway. 
