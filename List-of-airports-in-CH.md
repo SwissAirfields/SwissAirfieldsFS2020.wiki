@@ -1,99 +1,101 @@
-Viele viele Flugplätze...
-(Kategorien gemäss BAZL)
+Many many airfields ...
+(Categories according to [The Federal Office of Civil Aviation (FOCA)](https://www.bazl.admin.ch/bazl/en/home.html))
 
-* Generell scheinen Grasplätze nur minimal modelliert zu sein (nur Piste - generiert aus Nav-Daten?)
-* Bei Plätzen mit Hartbelag scheint sich jemand (oder eine AI) mit Taxiways und Parkings befasst zu haben (Naiv)
-* Einige Plätze fehlen ganz (Umlaut?). Andere sind vorhanden obwohl stillgelegt.
+* In general, grass areas seem to be only minimally modeled (runway only - generated from Nav data?)
+* In places with hard surfaces, someone (or AI) seems to have generated taxiways and parking (naive)
+* Some are completely missing. Others exist but have have been shut down / ceased operating.
 
-
-## Flugfelder
-    ICAO  Name                    Zustand in FS2020
-    LSPM  Ambri-Piotta            Piste, Taxiways, Parking (falscher Ort), Windsack, Com falsch
-    LSZE  Bad Ragaz               Piste, Strasse als Taxiway?, Parking z.T. falsch, kein Windsack, Com falsch
-    LSGB  Bex                     nur Piste (not drawn)
-    LSZP  Biel-Kappelen           nur Piste (not drawn), Textur mit Schnee
-    LSZU  Buttwil                 nur Pisten (not drawn)
-    LSZI  Fricktal-Schupfart      nur Pisten (not drawn)
-    LSGT  Gruyeres                nur Piste (not drawn)
-    LSZN  Hausen am Albis         Piste, Taxiways, Parking (nicht komplett), Windsack (falscher Ort), kein Com
-    LSPG  Kägiswil                -
-    LSGP  La Cote/Prangins        nur Piste (not drawn)
-    LSPL  Langenthal              Piste, Taxiways, Parking (nicht komplett), Windsack (falscher Ort), kein Com
-    LSZL  Locarno                 Pisten, Taxiways, Parking (nicht komplett), Windsack (falscher Ort)
-    LSML  Lodrino                 Piste, Taxiways, Parking (falscher Ort), Windsack (falscher Ort), Com falsch, unpassende Hochhäuser in Umgebung
-    LSZT  Lommis                  nur Piste (not drawn)
-    LSZO  Luzern-Beromünster      nur Pisten (not drawn)
-    LSMF  Mollis                  Piste, Taxiways, Parking (falscher Ort), kein Windsack, Com?
-    LSTO  Motiers                 nur Piste (not drawn)
-    LSPU  Münster                 -
-    LSGN  Neuchatel               Pisten, Taxiways, Parking (falscher Ort), Windsack (falscher Ort), 
-    LSTA  Raron                   Piste, Taxiways, Parking (nicht komplett), kein Windsack, Textur mit Schnee
-    LSGR  Reichenbach             Piste, Taxiways, Parking (nicht komplett), kein Windsack, Textur mit Schnee
-    LSGK  Saanen                  Piste, Taxiways (nicht komplett), Parking (falscher Ort), kein Windsack
-    LSZV  Sitterdorf              nur Piste (not drawn)
-    LSZK  Speck-Fehraltorf        Piste (Hartbelag), Taxiways, Parking (nicht komplett), Windsack (falscher Ort)
-    LSTS  St.Stephan              Piste, Taxiways, Parking, kein Windsack
-    LSZW  Thun                    nur Piste (not drawn)
-    LSPN  Triengen                Piste, Taxiways, Parking, kein Windsack
-    LSPV  Wangen-Lachen           Piste, Taxiways (nicht komplett), Parking (nicht komplett), Windsack (falscher Ort)
-    LSGY  Yverdon-les-bains       Piste, Taxiways, Parking, Windsack (falscher Ort)
-    LSTZ  Zweisimmen              Piste, Taxiway (nicht komplett), Parking, kein Windsack
-
-## Segelflugfeld
-    ICAO  Name                    Zustand in FS2020
-    LSPA  Amlikon                 nur Piste (not drawn)
-    LSTB  Bellechasse             nur Piste (not drawn)
-    LSZJ  Courtelary              nur Piste (not drawn)
-    LSPD  Dittingen               nur Piste (not drawn)
-    LSTR  Montricher              nur Piste (not drawn)
-    LSPO  Olten                   nur Piste (not drawn)
-    LSPF  Schaffhausen            nur Piste (not drawn)
-    LSZX  Schänis                 Piste, Taxiways, Parking, kein Windsack
-    LSPH  Winterthur              nur Piste (not drawn)
-    
-
-## Regionalflugplatz
-    ICAO  Name                    Zustand in FS2020
-    LSZB  Bern-Belp               x
-    LSZF  Birrfeld                x
-    LSZQ  Bressaucourt            x
-    LSGE  Ecuvillens              x
-    LSZG  Grenchen                x
-    LSGL  Lausanne-Blecherette    x
-    LSGC  Les Eplatures           -
-    LSZA  Lugano-Agno             x
-    LSZS  Samedan                 x
-    LSGS  Sion                    x
-    LSZR  St.Gallen-Altenrhein    x
-
-## Landesflughafen
-    ICAO  Name                    Zustand in FS2020
-    LSZM  Basel-Mulhouse          x
-    LSGG  Genf Cointrin           x
-    LSZH  Zürich-Kloten           x
-
-## Zivil mitbenutzte Militärflugplätze
-    ICAO  Name                    Zustand in FS2020
-    LSMA  Alpnach                 x
-    LSZC  Buochs                  x
-    LSMD  Dübendorf               x
-    LSME  Emmen                   x
-    LSMP  Payerne                 x
-
-## Militärflugplätze
-    ICAO  Name                    Zustand in FS2020
-    LSMM  Meiringen               x
+## Airfields
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | ---------------  |
+| LSPM  | Ambri-Piotta            | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
+| LSZE  | Bad Ragaz               | Runway, Street as a taxiway?, Parking partly wrong, no windsock, COM incorrect |
+| LSGB  | Bex                     | Runway only (not drawn) |
+| LSZP  | Biel-Kappelen           | Runway only (not drawn), Snow Textures |
+| LSZU  | Buttwil                 | Runways only (not drawn) |
+| LSZI  | Fricktal-Schupfart      | Runways only (not drawn) |
+| LSGT  | Gruyeres                | Runway only (not drawn) |
+| LSZN  | Hausen am Albis         | Runway, Taxiways, Parking (not complete), Windsock (wrong place), No COM |
+| LSPG  | Kägiswil                | - |
+| LSGP  | La Cote                 | Runway only (not drawn) |
+| LSPL  | Langenthal              | Runway, Taxiways, Parking (not complete), Windsock (wrong place), No COM |
+| LSZL  | Locarno                 | Runways, Taxiways, Parking (not complete), Windsock (wrong place) |
+| LSML  | Lodrino                 | Runway, Taxiways, Parking (wrong place), Windsock (wrong place), COM incorrect, unsuitable high-rise buildings shown |
+| LSZT  | Lommis                  | Runway only (not drawn) |
+| LSZO  | Luzern-Beromünster      | Runways only (not drawn) |
+| LSMF  | Mollis                  | Runway, Taxiways, Parking (wrong place), no windsock, COM? |
+| LSTO  | Motiers                 | Runway only (not drawn) |
+| LSPU  | Münster                 | - |
+| LSGN  | Neuchatel               | Runways, Taxiways, Parking (wrong place), Windsock (wrong place),  |
+| LSTA  | Raron                   | Runway, Taxiways, Parking (not complete), no windsock, Snow Textures |
+| LSGR  | Reichenbach             | Runway, Taxiways, Parking (not complete), no windsock, Snow Textures |
+| LSGK  | Saanen                  | Runway, Taxiways (not complete), Parking (wrong place), no windsock |
+| LSZV  | Sitterdorf              | Runway only (not drawn) |
+| LSZK  | Speck-Fehraltorf        | Runway (hard surface), Taxiways, Parking (not complete), Windsock (wrong place) |
+| LSTS  | St.Stephan              | Runway, Taxiways, Parking, no windsock |
+| LSZW  | Thun                    | Runway only (not drawn) |
+| LSPN  | Triengen                | Runway, Taxiways, Parking, no windsock |
+| LSPV  | Wangen-Lachen           | Runway, Taxiways (not complete), Parking (not complete), Windsock (wrong place) |
+| LSGY  | Yverdon-les-bains       | Runway, Taxiways, Parking, Windsock (wrong place) |
+| LSTZ  | Zweisimmen              | Runway, Taxiway (not complete), Parking, no windsock |
 
 
-## Stillgelegte, Ehemalige, Temporäre
-    ICAO  Name                    Zustand in FS2020
-          Ascona                  -
-          Hasenstrick             -
-          Interlaken              x
-          Kestenholz              -
-          Porrentruy              x
-          San Vittore             Vorhanden als Roveredo LSRO.    
-          Turtmann                x
-	
-	
-	
+## Glider fields
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | ---------------  |
+| LSPA  | Amlikon                 | Runway only (not drawn) |
+| LSTB  | Bellechasse             | Runway only (not drawn) |
+| LSZJ  | Courtelary              | Runway only (not drawn) |
+| LSPD  | Dittingen               | Runway only (not drawn) |
+| LSTR  | Montricher              | Runway only (not drawn) |
+| LSPO  | Olten                   | Runway only (not drawn) |
+| LSPF  | Schaffhausen            | Runway only (not drawn) |
+| LSZX  | Schänis                 | Runway, Taxiways, Parking, no windsock |
+| LSPH  | Winterthur              | Runway only (not drawn) |
+
+## Regional airfields
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | :-------------:  |
+| LSZB  | Bern-Belp               | x |
+| LSZF  | Birrfeld                | x |
+| LSZQ  | Bressaucourt            | x |
+| LSGE  | Ecuvillens              | x |
+| LSZG  | Grenchen                | x |
+| LSGL  | Lausanne-Blecherette    | x |
+| LSGC  | Les Eplatures           | - |
+| LSZA  | Lugano-Agno             | x |
+| LSZS  | Samedan                 | x |
+| LSGS  | Sion                    | x |
+| LSZR  | St.Gallen-Altenrhein    | x |
+
+## National airports
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | :-------------:  |
+| LSZM  |  Basel-Mulhouse         | x |
+| LSGG  |  Genf Cointrin          | x |
+| LSZH  |  Zürich-Kloten          | x |
+
+## Military airfields used by civilians
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | :-------------:  |
+| LSMA  |  Alpnach                | x |
+| LSZC  |  Buochs                 | x |
+| LSMD  |  Dübendorf              | x |
+| LSME  |  Emmen                  | x |
+| LSMP  |  Payerne                | x |
+
+## Military airfields
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | :-------------:  |
+| LSMM  |  Meiringen              | x |
+
+## Disused, former, temporary
+| ICAO  | Name                    | Status in FS2020 |
+| ----- | ----------------------- | :-------------:  |
+| LSZD |  Ascona                  | - |
+| LSPK |  Hasenstrick             | - |
+| LSMI |  Interlaken              | x |
+|      |  Kestenholz              | - |
+| LSZY |  Porrentruy              | x |
+|      |  San Vittore             | Available as Roveredo LSRO |
+| LSMJ |  Turtmann                | x |
