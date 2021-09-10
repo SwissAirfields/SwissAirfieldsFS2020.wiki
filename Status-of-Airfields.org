@@ -1,18 +1,18 @@
-|ICAO|Name|Last change|Custom Painted Lines|DEM Mesh|Custom Buildings|Decorations|Custom Objects|Custom lighting
-|LSZV|Sitterdorf|v0.11| | | | | | |
-|LSPH|Winterthur|v0.2|next release |next release | | |next release | |
-|LSPG|Kägiswil|v0.4| | | | | | |
-|LSZT|Lommis|v0.15|x| | |by Daniel|Landing T| |
-|LSZK|Speck-Fehraltorf|v0.6| | | | |Landing T, Markers| |
-|LSZI|Fricktal-Schupfart|v0.7|next release |next release | | |Landing T, Markers| |
-|LSGC|Les Eplatures|v0.15|x|next release | | | |next release
-|LSZQ|Bressaucourt|v0.9| |next release | | |Landing T| |
-|LSZF|Birrfeld|v0.15|x|next release |Rest. by Ben, Hangars by Frank, more next release| |Landing T, Windsock (semi)| |
-|LSGE|Ecuvillens|v0.11| |next release | | |Landing T|next release
-|LSZE|Bad Ragaz|v0.12| | | | | | |
-|LSGY|Yverdon les bains|v0.13| | | | |Landing T|next release
-|LSGT|Gruyere|v0.14|x| | | |Landing T, Signal, Markers| |
-|LSZN|Hausen am Albis|v0.15|x| | | |Landing T, Signal| |
+|ICAO|Name|Last change|WU6 rework|Custom Painted Lines|DEM Mesh|Custom Buildings|Decorations|Custom Objects|Custom lighting
+|LSZV|Sitterdorf|v0.11| | | | | | | |
+|LSPH|Winterthur|v0.2|next release|next release |next release | | |next release | |
+|LSPG|Kägiswil|v0.4| | | | | | | |
+|LSZT|Lommis|v0.15| |x| | |by Daniel|Landing T| |
+|LSZK|Speck-Fehraltorf|v0.6| | | | | |Landing T, Markers| |
+|LSZI|Fricktal-Schupfart|v0.7| |next release |next release | | |Landing T, Markers| |
+|LSGC|Les Eplatures|v0.15| |x|next release | | | |next release
+|LSZQ|Bressaucourt|v0.9| | |next release | | |Landing T| |
+|LSZF|Birrfeld|v0.15|next release|x|next release |Rest. by Ben, Hangars by Frank, more next release| |Landing T, Windsock (semi)| |
+|LSGE|Ecuvillens|v0.11| | |next release | | |Landing T|next release
+|LSZE|Bad Ragaz|v0.12| | | | | | | |
+|LSGY|Yverdon les bains|v0.13| | | | | |Landing T|next release
+|LSGT|Gruyere|v0.14| |x| | | |Landing T, Signal, Markers| |
+|LSZN|Hausen am Albis|v0.15| |x| | | |Landing T, Signal| |
 
 
 ** Known Issues all airfields
