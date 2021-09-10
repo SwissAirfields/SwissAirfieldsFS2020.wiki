@@ -1,5 +1,5 @@
 |ICAO|Name|Last change|WU6 rework|Custom Painted Lines|DEM Mesh|Custom Buildings|Decorations|Custom Objects|Custom lighting
-|LSZV|Sitterdorf|v0.11| | | | | | | |
+|LSZV|Sitterdorf|v0.11|next release| | | | | | |
 |LSPH|Winterthur|v0.2|next release|next release |next release | | |next release | |
 |LSPG|Kägiswil|v0.4| | | | | | | |
 |LSZT|Lommis|v0.15| |x| | |by Daniel|Landing T| |
