@@ -12,7 +12,7 @@
 |LSZE|Bad Ragaz          |v0.12  |   |             |        | | | | |
 |LSGY|Yverdon les bains  |v0.13  |   |             |        | | |Landing T|next release
 |LSGT|Gruyere            |v0.14  |   |x            |        | | |Landing T, Signal, Markers| |
-|LSZN|Hausen am Albis    |v0.15  |   |x            |        | | |Landing T, Signal| |
+|LSZN|Hausen am Albis    |v0.15  |NR |x            |NR      | | |Landing T, Signal| |
 
 NR = next release (= done but not published yet)
 
