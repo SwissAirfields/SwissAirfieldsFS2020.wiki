@@ -6,7 +6,7 @@
 |LSZK|Speck-Fehraltorf   |v0.6   |   |             |        | | |Landing T, Markers| |
 |LSZI|Fricktal-Schupfart |v0.7   |NR |NR           |NR      | | |Landing T, Markers| |
 |LSGC|Les Eplatures      |v0.15  |NR |x            |NR      | | | |next release
-|LSZQ|Bressaucourt       |v0.9   |   |             |NR      | | |Landing T| |
+|LSZQ|Bressaucourt       |v0.9   |NR |             |NR      | | |Landing T| |
 |LSZF|Birrfeld           |v0.15  |NR |x            |NR      |Rest. by Ben, Hangars by Frank, more next release| |Landing T, Windsock (semi)| |
 |LSGE|Ecuvillens         |v0.11  |NR |             |NR      | | |Landing T|next release
 |LSZE|Bad Ragaz          |v0.12  |   |             |        | | | | |
