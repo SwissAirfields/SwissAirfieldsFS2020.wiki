@@ -10,7 +10,7 @@
 |LSZF|Birrfeld           |v0.15  |NR |x            |NR      |Rest. by Ben, Hangars by Frank, more next release| |Landing T, Windsock (semi)| |
 |LSGE|Ecuvillens         |v0.11  |NR |             |NR      | | |Landing T|next release
 |LSZE|Bad Ragaz          |v0.12  |NR |             |NR      | | | | |
-|LSGY|Yverdon les bains  |v0.13  |   |             |        | | |Landing T|next release
+|LSGY|Yverdon les bains  |v0.13  |NR |             |NR      | | |Landing T|next release
 |LSGT|Gruyere            |v0.14  |   |x            |        | | |Landing T, Signal, Markers| |
 |LSZN|Hausen am Albis    |v0.15  |NR |x            |NR      | | |Landing T, Signal| |
 
