@@ -23,7 +23,7 @@ Many many airfields ...
 | LSML  | Lodrino                 | Runway, Taxiways, Parking (wrong place), Windsock (wrong place), COM incorrect, unsuitable high-rise buildings shown |
 | LSZT  | Lommis                  | Runway only (not drawn) |
 | LSZO  | Luzern-Beromünster      | Runways only (not drawn) |
-| LSMF  | Mollis                  | Runway, Taxiways, Parking (wrong place), no windsock, COM? |
+| LSZM  | Mollis                  | Runway, Taxiways, Parking (wrong place), no windsock, COM? |
 | LSTO  | Motiers                 | Runway only (not drawn) |
 | LSPU  | Münster                 | - |
 | LSGN  | Neuchatel               | Runways, Taxiways, Parking (wrong place), Windsock (wrong place),  |
@@ -71,7 +71,7 @@ Many many airfields ...
 ## National airports
 | ICAO  | Name                    | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  |
-| LSZM  |  Basel-Mulhouse         | x |
+| LFSB  |  Basel-Mulhouse         | x |
 | LSGG  |  Genf Cointrin          | x |
 | LSZH  |  Zürich-Kloten          | x |
 
