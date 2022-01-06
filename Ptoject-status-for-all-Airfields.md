@@ -1,4 +1,0 @@
-## Zurich Area
-
-
-## Geneva Area
