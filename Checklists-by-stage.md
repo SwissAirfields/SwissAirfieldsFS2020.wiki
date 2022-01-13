@@ -16,7 +16,7 @@ When starting out, focus on the functioanal parts of the airfield listed in stag
 * Aprons
 * Taxiways and Parking ([Tutorial](https://www.youtube.com/watch?v=ekRm-723JhU&t=1061s))
     * Set headings of parkings AFTER connecting to taxiway
-    * Fuel type parking
+    * Fuel type parking (generated models can now be prevented)
     * Remove ground crew, probability for parked planes, vehicles etc.: ([discussion](https://forums.flightsimulator.com/t/how-do-i-remove-ground-crew/267790/61))
 * Place wind sock(s)
     * check/alter orientation to 0°
@@ -26,11 +26,13 @@ When starting out, focus on the functioanal parts of the airfield listed in stag
 * Set com frequencies ([discussion](https://www.fsdeveloper.com/forum/threads/introduction-to-msfs-sdk-scenery.448469/page-2))
     * Check "SimpleNavData"-Sample from SDK-Folder for possible types
     * AFIS --> UNICOM
-* Add Runway and taxiway lighting (if applicable). Remove in field is not NVFR rated or if they don'shouldn't be there (e.g. LSGL)
+* Add Runway and taxiway lighting (if applicable). Remove if field is not NVFR rated or if they shouldn't be there (e.g. LSGL)
 * Custom Markings for Apron textures ([Tutorial](https://www.youtube.com/watch?v=yI5iZCrkjVc))
-* Wind-T - use the custom object in the SACommon library ([discussion](https://www.reddit.com/r/FS2020Creation/comments/jcwjcb/update_ameland_airport_ehal_now_with_animated/))
-* Airfield and runway markers - cones or flags... (custom objects necessary - use the custom object in the SACommon library)
+* Custom painted lines if applicable
+* Wind-T - SimObject must be airfield specific because flipping orientation is hardcoded. ([discussion](https://www.reddit.com/r/FS2020Creation/comments/jcwjcb/update_ameland_airport_ehal_now_with_animated/))
+* Airfield and runway markers - cones or flags... (custom objects necessary - check the SACommon library)
 * Fences - optional if they are a prominent obstruction or a visual marker for the arifield. Otherwise they can be added as part of stage 2.
+* mow lawn
 
 At this stage, the Airfield can be considered functional & released as v1.0.
 
@@ -46,7 +48,6 @@ Use the [Categorised Scenery Asset Visual Reference Guide](https://flightsim.to/
 
 ## Stage 3 (perfect)
 
-* Higher resolution elevation data (method not yet published)
-* Replace ground textures (projected meshes?)
+* Replace ground textures if necessary (projected meshes?)
 * Custom buildings, 3d objects
 * Correct scenery errors in the vicinity of airfield (landmark buildings, power lines etc.)
