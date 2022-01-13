@@ -36,7 +36,7 @@ At this stage, the Airfield can be considered functional & released as v1.0.
 
 ## Stage 2 (pretty)
 
-Use the [Categorised Scenery Asset Visual Reference Guide](https://flightsim.to/file/9782/categorised-scenery-asset-visual-reference-guide-books-1-to-4) on flightsim.to as a refernce to help finding scenery objects.
+Use the [Categorised Scenery Asset Visual Reference Guide](https://flightsim.to/file/9782/categorised-scenery-asset-visual-reference-guide-books-1-to-4) on flightsim.to as a reference to help finding scenery objects.
 
 * Parked cars
 * Tables and chairs (restaurant...)
