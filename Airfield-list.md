@@ -56,8 +56,6 @@ HEL AD = Heliport (private use)
 | LSPH  | Winterthur              | Regional         | AD       | 0.16           | TBA             |
 | LSZH  | Zürich-Kloten           | National         | AP       | Not started    | N/A             |
 
-## Geneva Area
-
 ## FIR Switzerland - Geneva Area
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | SU7 Compatible? | [Requested by](https://github.com/SwissAirfields/SwissAirfieldsFS2020/wiki/Next-Fields#work-pipeline) |
