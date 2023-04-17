@@ -1,4 +1,6 @@
 
+This list is split into the 2 FIR regions covering entire Switzerland.
+
 List compiled from "Radio Facility Index" (COM 2-APP 1) in [Skyguide VFR Manual](https://www.skybriefing.com/documents/10156/645440/eVFR_eGEN_en_13_2021.pdf/2dab6699-d5ea-87e8-dd7b-b6b72704e8b6?t=1639469405253)
 
 AP = Available for public use
