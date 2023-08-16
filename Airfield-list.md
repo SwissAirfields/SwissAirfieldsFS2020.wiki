@@ -28,7 +28,7 @@ HEL AD = Heliport (private use)
 | LSMD  | Dübendorf               | Military         | AD       | Not started    | N/A              | Schoch                  |
 | LSME  | Emmen                   | Military         | AD       | Not started    | N/A              |
 | LSZI  | Fricktal-Schupfart      | Regional         | AD       | 0.16           | TBA              |
-| LSZG  | Grenchen                | Regional         | AP       | Not started    | N/A              | renatoflug, Boeing 738) |
+| LSZG  | Grenchen                | Regional         | AP       | Not started    | N/A              | renatoflug, Boeing 738  |
 | LSZN  | Hausen am Albis         | Regional         | AD       | 0.16           | TBA              |
 | LSPG  | Kägiswil                | Regional         | AD       | 0.4?           | TBA              |
 | LSPL  | Langenthal              | Regional         | AD       | Not started    | N/A              | renatoflug              |
