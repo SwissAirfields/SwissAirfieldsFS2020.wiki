@@ -43,7 +43,6 @@ Use the [Categorised Scenery Asset Visual Reference Guide](https://flightsim.to/
 * Parked cars
 * Tables and chairs (restaurant...)
 * Props (barrels, rubbish containers etc.)
-* People?
 * Water surfaces
 
 ## Stage 3 (perfect)
@@ -51,3 +50,4 @@ Use the [Categorised Scenery Asset Visual Reference Guide](https://flightsim.to/
 * Replace ground textures if necessary (projected meshes?)
 * Custom buildings, 3d objects
 * Correct scenery errors in the vicinity of airfield (landmark buildings, power lines etc.)
+* People (animated)
