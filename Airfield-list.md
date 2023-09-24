@@ -28,7 +28,7 @@ HEL AD = Heliport (private use)
 | LSZU  | Buttwil                 | Regional         | AD       | Not started    | N/A              | Runways only (not drawn) |
 | LSZJ  | Courtelary              | Glider           | AD       | Not started    | N/A              | Runway only (not drawn) |
 | LSPD  | Dittingen               | Glider           | AD       | Not started    | N/A              | Runway only (not drawn) |
-| LSMD  | Dübendorf               | Military         | AD       | Not started    | N/A              | 
+| LSMD  | Dübendorf               | Military         | AD       | Not started    | N/A              | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
 | LSME  | Emmen                   | Military         | AD       | Not started    | N/A              | x |
 | LSZI  | Fricktal-Schupfart      | Regional         | AD       | 0.16           | TBA              | Runways only (not drawn) |
 | LSZG  | Grenchen                | Regional         | AP       | Not started    | N/A              | ???? |
