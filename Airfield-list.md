@@ -18,7 +18,7 @@ HEL AD = Heliport (private use)
 | LSPM  | Ambri                   | Regional         | AD       | 0.17           | Yes              | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
 | LSPA  | Amlikon                 | Glider           | AD       | 0.17           | Yes              | Runway only (not drawn) |
 | LSZE  | Bad Ragaz               | Regional         | AD       | 0.16           | TBA              | Runway, Street as a taxiway?, Parking partly wrong, no windsock, COM incorrect |
-| LSXB  | Balzers                 | Heliport         | HEL AD   | Not started    | N/A              |
+| LSXB  | Balzers                 | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LFSB  | Basel-Mulhouse          | National         | AP       | Not started    | N/A              | ??? |
 | LSZB  | Bern-Belp               | Regional         | AP       | Not started    | N/A              | ??? |
 | LSZP  | Biel-Kappelen           | Regional         | AD       | Not started    | N/A              | Runway only (not drawn), Snow Textures |
@@ -43,13 +43,13 @@ HEL AD = Heliport (private use)
 | LSMM  | Meiringen               | Military         | AD       | Not started    | N/A              | x |
 | LSZM  | Mollis                  | Regional         | AD       | Not started    | N/A              | Runway, Taxiways, Parking (wrong place), no windsock, COM? |
 | LSPU  | Münster                 | Regional         | AD       | Not started    | N/A              | - |
-| LSMI  | Interlaken              | Heliport         | HEL AD   | Not started    | N/A              |
+| LSMI  | Interlaken              | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSPO  | Olten                   | Glider           | AD       | Not started    | N/A              | Runway only (not drawn) |
 | LSGR  | Reichenbach             | Regional         | AD       | Not started    | N/A              | Runway, Taxiways, Parking (not complete), no windsock, Snow Textures |
-| LSZS  | Samedan                 | Regional         | AP       | Not started    | N/A              | ???? |
+| LSZS  | Samedan                 | Regional         | AP       | Not started    | N/A              |  Runway, Taxiways, Parking (not complete), Windsock (wrong place) |
 | LSZX  | Schänis                 | Glider           | AD       | Not started    | N/A              | Runway, Taxiways, Parking, no windsock |
 | LSPF  | Schaffhausen            | Glider           | AD       | 0.18           | N/A              | Runway only (not drawn) | 
-| LSXS  | Schindellegi            | Heliport         | HEL AD   | Not started    | N/A              |
+| LSXS  | Schindellegi            | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSZV  | Sitterdorf              | Regional         | AD       | 0.16           | TBA              | Runway only (not drawn) |
 | LSZR  | St.Gallen-Altenrhein    | Regional         | AD       | Not planned    | N/A              | Added to MSFS in World Update VI: Germany/Austria/Switzerland |
 | LSZK  | Speck-Fehraltorf        | Regional         | AD       | 0.6?           | TBA              | Runway (hard surface), Taxiways, Parking (not complete), Windsock (wrong place) |
@@ -81,7 +81,7 @@ HEL AD = Heliport (private use)
 | LSTS  | St.Stephan              | Airfield         | AD       | Not started    | N/A              | Runway, Taxiways, Parking, no windsock |
 | LSGY  | Yverdon-Les-Bains       | Airfield         | AD       | 0.16           | TBA              | Runway, Taxiways, Parking, Windsock (wrong place) |
 | LSTZ  | Zweisimmen              | Airfield         | AD       | Not started    | N/A              | Runway, Taxiway (not complete), Parking, no windsock |
-| LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | N/A              |
+| LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 
 
 ## Disused, former, temporary
