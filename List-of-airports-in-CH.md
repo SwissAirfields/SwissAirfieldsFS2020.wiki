@@ -8,7 +8,7 @@ Many many airfields ...
 ## Airfields
 | ICAO  | Name                    | Status in FS2020 |
 | ----- | ----------------------- | ---------------  |
-| LSPM  | Ambri-Piotta            | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
+| LSPM  | Ambri                   | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
 | LSZE  | Bad Ragaz               | Runway, Street as a taxiway?, Parking partly wrong, no windsock, COM incorrect |
 | LSGB  | Bex                     | Runway only (not drawn) |
 | LSZP  | Biel-Kappelen           | Runway only (not drawn), Snow Textures |
@@ -22,7 +22,7 @@ Many many airfields ...
 | LSZL  | Locarno                 | Runways, Taxiways, Parking (not complete), Windsock (wrong place) |
 | LSML  | Lodrino                 | Runway, Taxiways, Parking (wrong place), Windsock (wrong place), COM incorrect, unsuitable high-rise buildings shown |
 | LSZT  | Lommis                  | Runway only (not drawn) |
-| LSZO  | Luzern-Beromünster      | Runways only (not drawn) |
+| LSZO  | Luzern-Beromünster      | Added to MSFS in Sim Update VII |
 | LSZM  | Mollis                  | Runway, Taxiways, Parking (wrong place), no windsock, COM? |
 | LSTO  | Motiers                 | Runway only (not drawn) |
 | LSPU  | Münster                 | - |
@@ -63,17 +63,17 @@ Many many airfields ...
 | LSZG  | Grenchen                | x |
 | LSGL  | Lausanne-Blecherette    | x |
 | LSGC  | Les Eplatures           | - |
-| LSZA  | Lugano-Agno             | x |
+| LSZA  | Lugano-Agno             | Added to MSFS in Sim Update VII  |
 | LSZS  | Samedan                 | x |
 | LSGS  | Sion                    | x |
-| LSZR  | St.Gallen-Altenrhein    | x |
+| LSZR  | St.Gallen-Altenrhein    | Added to MSFS in World Update VI: Germany/Austria/Switzerland |
 
 ## National airports
 | ICAO  | Name                    | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  |
 | LFSB  |  Basel-Mulhouse         | x |
 | LSGG  |  Genf Cointrin          | x |
-| LSZH  |  Zürich-Kloten          | x |
+| LSZH  |  Zürich-Kloten          | Added to MSFS in Sim Update VII |
 
 ## Military airfields used by civilians
 | ICAO  | Name                    | Status in FS2020 |
