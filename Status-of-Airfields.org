@@ -42,7 +42,7 @@ By mentions in comments section on flightsim.to or microsoft forum.
 - LSMF Mollis (Adoga, wev01, kekela)
 - LSTB Bellechasse (popapig)
 
-** High altitude fields
+*** High altitude fields
 
 - Theodul-Gletscher (Dready1906)
 - Mürren-Blumental Winterlandeplatz (Dready1906)
