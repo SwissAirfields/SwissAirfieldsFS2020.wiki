@@ -5,6 +5,7 @@ This list is split into the 2 FIR regions covering entire Switzerland. List comp
 
 
 AP = Available for public use
+
 AD = Private Airfield
 
 ## FIR Switzerland Zurich Area Airfields
