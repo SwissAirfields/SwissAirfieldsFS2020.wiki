@@ -1,7 +1,7 @@
 
-Many many airfields...
+Airfield list is split into the 2 FIR regions covering entire Switzerland. Heliport list covers entire Switzerland.
 
-This list is split into the 2 FIR regions covering entire Switzerland. List compiled from "Radio Facility Index" (COM 2-APP 1) in [Skyguide VFR Manual](https://www.skybriefing.com/evfr-manual-gen)
+List compiled from "Radio Facility Index" (COM 2-APP 1) in [Skyguide VFR Manual](https://www.skybriefing.com/evfr-manual-gen)
 
 
 AP = Available for public use
