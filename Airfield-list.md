@@ -5,10 +5,9 @@ This list is split into the 2 FIR regions covering entire Switzerland. List comp
 
 
 AP = Available for public use
-
 AD = Private Airfield
 
-## FIR Switzerland - Zurich Area
+## FIR Switzerland Zurich Area Airfields
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | SU13 Compatible? | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    | :-----------:    |
@@ -54,7 +53,7 @@ AD = Private Airfield
 | LSPH  | Winterthur              | Regional         | AD       | 0.16           | TBA              | Runway only (not drawn) |
 | LSZH  | Zürich-Kloten           | National         | AP       | Not planned    | N/A              | Added to MSFS in Sim Update VII |
 
-## FIR Switzerland - Geneva Area
+## FIR Switzerland Geneva Area Airfields
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | SU13 Compatible? | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    | :-----------:    |
@@ -77,9 +76,7 @@ AD = Private Airfield
 | LSGY  | Yverdon-Les-Bains       | Airfield         | AD       | 0.16           | TBA              | Runway, Taxiways, Parking, Windsock (wrong place) |
 | LSTZ  | Zweisimmen              | Airfield         | AD       | Not started    | N/A              | Runway, Taxiway (not complete), Parking, no windsock |
 
-## Heliports
-
-## FIR Switzerland
+## FIR Switzerland Heliports
 
 HEL AD = Heliport (private use)
 
