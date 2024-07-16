@@ -3,6 +3,7 @@ Airfield list is split into the 2 FIR regions covering entire Switzerland. Helip
 
 List compiled from "Radio Facility Index" (COM 2-APP 1) in [Skyguide VFR Manual](https://www.skybriefing.com/evfr-manual-gen)
 
+CATEGORY:
 
 AP = Available for public use
 
@@ -10,7 +11,7 @@ AD = Private Airfield
 
 ## FIR Switzerland Zurich Area Airfields
 
-| ICAO  | Name                    | Type of Airfield | Category | Project Status | SU13 Compatible? | Status in FS2020 |
+| ICAO  | Name                    | Type of Airfield | Category | Project Status | SU15 Compatible? | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    | :-----------:    |
 | LSMA  | Alpnach                 | Military         | AD       | Not started    | N/A              | x | 
 | LSPM  | Ambri                   | Regional         | AD       | 0.17           | Yes              | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
