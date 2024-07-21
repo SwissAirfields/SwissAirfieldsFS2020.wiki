@@ -13,11 +13,11 @@ AD = Private Airfield
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | SU15 Compatible? | Status in FS2020 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    | :-----------:    |
-| LSMA  | Alpnach                 | Military         | AD       | Not started    | N/A              | x | 
+| LSMA  | Alpnach                 | Military         | AD       | Not started    | N/A              | x |
 | LSPM  | Ambri                   | Regional         | AD       | 0.17           | Yes              | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
 | LSPA  | Amlikon                 | Glider           | AD       | 0.17           | Yes              | Runway only (not drawn) |
 | LSZE  | Bad Ragaz               | Regional         | AD       | 0.16           | TBA              | Runway, Street as a taxiway?, Parking partly wrong, no windsock, COM incorrect |
-| LFSB  | Basel-Mulhouse          | National         | AP       | Not started    | N/A              | ??? |
+| LFSB  | Basel-Mulhouse          | National         | AP       | Not started    | N/A              | x |
 | LSZB  | Bern-Belp               | Regional         | AP       | Not started    | N/A              | ??? |
 | LSZP  | Biel-Kappelen           | Regional         | AD       | Not started    | N/A              | Runway only (not drawn), Snow Textures |
 | LSZF  | Birrfeld                | Regional         | AP       | 0.16           | N/A              | x |
@@ -29,7 +29,7 @@ AD = Private Airfield
 | LSMD  | Dübendorf               | Military         | AD       | Not started    | N/A              | Runways, taxiways, parking (wrong place), windsock, COM incorrect |
 | LSME  | Emmen                   | Military         | AD       | Not started    | N/A              | x |
 | LSZI  | Fricktal-Schupfart      | Regional         | AD       | 0.16           | TBA              | Runways only (not drawn) |
-| LSZG  | Grenchen                | Regional         | AP       | Not started    | N/A              | ???? |
+| LSZG  | Grenchen                | Regional         | AP       | Not started    | N/A              | Runways, taxiways, parking, windsocks, custom objects! |
 | LSZN  | Hausen am Albis         | Regional         | AD       | 0.16           | TBA              | Runway, Taxiways, Parking (not complete), Windsock (wrong place), No COM |
 | LSPG  | Kägiswil                | Regional         | AD       | 0.4?           | TBA              | - |
 | LSPL  | Langenthal              | Regional         | AD       | Not started    | N/A              | Runway, Taxiways, Parking (not complete), Windsock (wrong place), No COM |
