@@ -32,7 +32,7 @@ When starting out, focus on the functioanal parts of the airfield listed in stag
 * Wind-T - SimObject must be airfield specific because flipping orientation is hardcoded. ([discussion](https://www.reddit.com/r/FS2020Creation/comments/jcwjcb/update_ameland_airport_ehal_now_with_animated/))
 * Airfield and runway markers - cones or flags... (custom objects necessary - check the SACommon library)
 * Fences - optional if they are a prominent obstruction or a visual marker for the arifield. Otherwise they can be added as part of stage 2.
-* mow lawn
+* mow lawn - Create a simple cube in Blender/3ds with MSFS material type "Environment Occluder" ([Tutorial](https://youtu.be/o_Tz89qipkw&t=1725))
 
 At this stage, the Airfield can be considered functional & released as v1.0.
 
