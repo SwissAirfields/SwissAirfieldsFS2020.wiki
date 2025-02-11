@@ -93,27 +93,27 @@ HEL AD = Heliport (private use)
 | LSXN  | Haltikon                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
 | LSXH  | Holziken                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipads |
 | LSXI  | Interlaken              | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXL  | Lauterbrunnen           | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSEY  | Leysin                  | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXP  | Pfaffnau                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSER  | Raron                   | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
+| LSXL  | Lauterbrunnen           | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEY  | Leysin                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipads |
+| LSXP  | Pfaffnau                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSER  | Raron                   | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXV  | San Vittore             | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSXC  | Schattenhalb            | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXS  | Schindellegi            | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXA  | Tavanasa                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXT  | Trogen                  | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXU  | Untervaz                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXW  | Würenlingen             | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
+| LSXS  | Schindellegi            | Heliport         | HEL AD   | Not started    | Stock buildings, Helipad present on top of a building (not drawn), Snow Textures |
+| LSXA  | Tavanasa                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXT  | Trogen                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSXU  | Untervaz                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), platform missing, Snow Textures |
 
 ## Disused, former, temporary
 
-| ICAO  | Name                    | Status in FS2020 |
+| ICAO  | Name                    | Status in FS2024 |
 | ----- | ----------------------- | :-------------:  |
 | LSZD |  Ascona                  | - |
 | LSPK |  Hasenstrick             | - |
-| LSMI |  Interlaken              | x |
+| LSMI |  Interlaken              | - |
 |      |  Kestenholz              | - |
 | LSZY |  Porrentruy              | x |
 |      |  San Vittore             | Available as Roveredo LSRO |
-| LSMJ |  Turtmann                | x |
+| LSMJ |  Turtmann                | - |
+| LSXW |  Würenlingen             | - |
