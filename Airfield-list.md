@@ -82,16 +82,16 @@ AD = Private Airfield
 
 HEL AD = Heliport (private use)
 
-| ICAO  | Name                    | Type of Airfield | Category | Project Status | SU13 Compatible? | Status in FS2020 |
-| ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    | :-----------:    |
-| LSXB  | Balzers                 | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXE  | Erstfeld                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSEG  | Gampel                  | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXO  | Gossau                  | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXG  | Gsteigwiler             | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXN  | Haltikon                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
-| LSXH  | Holziken                | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
+| ICAO  | Name                    | Type of Airfield | Category | Project Status | Status in FS2024 |
+| ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    |
+| LSXB  | Balzers                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXE  | Erstfeld                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEG  | Gampel                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
+| LSXO  | Gossau                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
+| LSXG  | Gsteigwiler             | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXN  | Haltikon                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSXH  | Holziken                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipads |
 | LSXI  | Interlaken              | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSXL  | Lauterbrunnen           | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSEY  | Leysin                  | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
