@@ -105,7 +105,7 @@ HEL AD = Heliport (private use)
 | LSXU  | Untervaz                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), platform missing, Snow Textures |
 
-## FIR Switzerland Hosptial Heliports
+## FIR Switzerland Hospital Heliports
 
 HEL AD = Heliport (private use)
 
