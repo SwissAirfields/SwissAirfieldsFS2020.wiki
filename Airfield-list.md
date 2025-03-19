@@ -105,6 +105,29 @@ HEL AD = Heliport (private use)
 | LSXU  | Untervaz                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), platform missing, Snow Textures |
 
+## FIR Switzerland Hosptial Heliports
+
+HEL AD = Heliport (private use)
+
+| ICAO  | Name                    | Type of Airfield | Category | Project Status | Status in FS2024 |
+| ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    |
+| LSHA  | Aarau Kantonsspital     | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHB  | Basel Universitätsspital | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHI  | Bern Inselspital        | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHC  | Chur Kantonsspital      | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHD  | Davos Regionalspital    | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHU  | Genève HUG              | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSEA  | Gstaad-Inn (Winter)     | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHK  | Interlaken Spital       | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHV  | Lausanne CHUV           | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHL  | Luzern Kantonsspital    | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHH  | Nottwil SPZ Schweizer Para-plegiker-Zentrum  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHG  | St. Gallen Kantonsspital | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHN  | St. Gallen Ostschweizer Kinderspital | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHS  | Sion (Hôpital de Sion) | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHW  | Winterthur Kantonsspital | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+| LSHZ  | Zurich Universitätsspital | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
+
 ## Disused, former, temporary
 
 | ICAO  | Name                    | Status in FS2024 |
