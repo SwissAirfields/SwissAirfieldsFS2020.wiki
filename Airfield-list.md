@@ -84,8 +84,8 @@ HEL AD = Heliport (private use)
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | Status in FS2024 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    |
-| LSXB  | Balzers                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXB  | Balzers                 | Heliport         | HEL AD   | 0.8            | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | 0.5            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXE  | Erstfeld                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEG  | Gampel                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
 | LSXO  | Gossau                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
