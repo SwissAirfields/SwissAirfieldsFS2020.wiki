@@ -84,10 +84,10 @@ HEL AD = Heliport (private use)
 
 | ICAO  | Name                    | Type of Airfield | Category | Project Status | Status in FS2024 |
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    |
-| LSXB  | Balzers                 | Heliport         | HEL AD   | 0.8            | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | 0.5            | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXB  | Balzers                 | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXE  | Erstfeld                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSEG  | Gampel                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
+| LSEG  | Gampel                  | Heliport         | HEL AD   | 0.5            | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
 | LSXO  | Gossau                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
 | LSXG  | Gsteigwiler             | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXN  | Haltikon                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
@@ -100,7 +100,7 @@ HEL AD = Heliport (private use)
 | LSXV  | San Vittore             | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSXC  | Schattenhalb            | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
 | LSXS  | Schindellegi            | Heliport         | HEL AD   | Not started    | Stock buildings, Helipad present on top of a building (not drawn), Snow Textures |
-| LSXA  | Tavanasa                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXA  | Tavanasa                | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXT  | Trogen                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
 | LSXU  | Untervaz                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEZ  | Zermatt                 | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), platform missing, Snow Textures |
