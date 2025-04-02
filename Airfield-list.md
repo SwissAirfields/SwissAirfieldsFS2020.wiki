@@ -86,10 +86,10 @@ HEL AD = Heliport (private use)
 | ----- | ----------------------- | :-------------:  | :-----:  | :-----------:  | :-----------:    |
 | LSXB  | Balzers                 | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEC  | Collombey-Muraz         | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSXE  | Erstfeld                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSEG  | Gampel                  | Heliport         | HEL AD   | 0.5            | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
-| LSXO  | Gossau                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
-| LSXG  | Gsteigwiler             | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXE  | Erstfeld                | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSEG  | Gampel                  | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipad |
+| LSXO  | Gossau                  | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
+| LSXG  | Gsteigwiler             | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXN  | Haltikon                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
 | LSXH  | Holziken                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipads |
 | LSXI  | Interlaken              | Heliport         | HEL AD   | Not started    | N/A              | ICAO not present (not drawn) |
