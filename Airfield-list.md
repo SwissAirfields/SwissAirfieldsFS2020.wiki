@@ -91,9 +91,9 @@ HEL AD = Heliport (private use)
 | LSXO  | Gossau                  | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present on top of a building (not drawn), Snow Textures |
 | LSXG  | Gsteigwiler             | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSXN  | Haltikon                | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn) |
-| LSXH  | Holziken                | Heliport         | HEL AD   | 0.8            | Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSXI  | Interlaken              | Heliport         | HEL AD   | Not started    | Wrong ICAO (LSVBJ) Stock buildings, Helipads present (not drawn), Snow Textures |
-| LSXL  | Lauterbrunnen           | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXH  | Holziken                | Heliport         | HEL AD   | 0.8 1 helipad still to be drawn | Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXI  | Interlaken              | Heliport         | HEL AD   | 1.0            | Wrong ICAO (LSVBJ) Stock buildings, Helipads present (not drawn), Snow Textures |
+| LSXL  | Lauterbrunnen           | Heliport         | HEL AD   | 1.0            | Stock buildings, Helipads present (not drawn), Snow Textures |
 | LSEY  | Leysin                  | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures, Trees obstructing helipads |
 | LSXP  | Pfaffnau                | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn) |
 | LSER  | Raron                   | Heliport         | HEL AD   | Not started    | Stock buildings, Helipads present (not drawn), Snow Textures |
